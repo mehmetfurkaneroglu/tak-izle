@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Still image class, PTP/MTP protocol: any Android tablet or phone in "File transfer" mode. -->
+    <usb-device class="6" subclass="1" protocol="1" />
+</resources>

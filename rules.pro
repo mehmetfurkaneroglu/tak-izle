@@ -1,0 +1,6 @@
+-keepattributes SourceFile,LineNumberTable
+-dontwarn com.google.errorprone.annotations.**
+-dontwarn org.checkerframework.**
+-dontwarn java.lang.reflect.AnnotatedType
+-dontwarn javax.annotation.**
+-dontwarn org.jetbrains.annotations.**
