@@ -97,5 +97,5 @@ act as a host. Tested on a Dijitsu 43DS9800 with a Samsung Galaxy Tab A9+. Build
 ## Kullanılan açık kaynak parçalar
 
 [AndroidX Media3](https://github.com/androidx/media), AndroidX, [Guava](https://github.com/google/guava) ve Kotlin
-kitaplıkları ([Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)), Checker Framework açıklamaları (MIT) ve
-[Outfit](https://github.com/Outfitio/Outfit-Fonts) yazı tipi ([SIL OFL 1.1](FONT-LICENSE-OFL.txt)).
+kitaplıkları ([Apache 2.0](licenses/libraries-Apache-2.0.txt)), Checker Framework açıklamaları ([MIT](licenses/checker-qual-MIT.txt)) ve
+[Outfit](https://github.com/Outfitio/Outfit-Fonts) yazı tipi ([SIL OFL 1.1](licenses/outfit-font-OFL.txt)).
